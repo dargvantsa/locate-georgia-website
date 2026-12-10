@@ -179,7 +179,7 @@ not_included:
 - Drinks outside the programme
 - Tips for guide and driver
 - Optional boat ride in Prometheus Cave
-featured: false
+featured: true
 order: 31
 published: true
 ---

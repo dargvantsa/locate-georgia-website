@@ -218,7 +218,7 @@ not_included:
 - Personal expenses
 - Drinks outside the programme
 - Tips for guide and driver
-featured: false
+featured: true
 order: 30
 published: true
 ---
