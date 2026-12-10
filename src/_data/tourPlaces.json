@@ -278,5 +278,40 @@
   "lat": 42.0028,
   "lng": 45.7097,
   "region": "kakheti"
+ },
+ {
+  "value": "ambrolauri",
+  "label": "Ambrolauri (Racha)",
+  "lat": 42.5208,
+  "lng": 43.1497,
+  "region": "racha"
+ },
+ {
+  "value": "nikortsminda",
+  "label": "Nikortsminda Cathedral",
+  "lat": 42.4628,
+  "lng": 43.1125,
+  "region": "racha"
+ },
+ {
+  "value": "khvanchkara",
+  "label": "Khvanchkara",
+  "lat": 42.5403,
+  "lng": 43.0172,
+  "region": "racha"
+ },
+ {
+  "value": "oni",
+  "label": "Oni",
+  "lat": 42.5794,
+  "lng": 43.4425,
+  "region": "racha"
+ },
+ {
+  "value": "nasakirali",
+  "label": "Nasakirali tea plantations",
+  "lat": 41.9578,
+  "lng": 42.0547,
+  "region": "guria"
  }
 ]
